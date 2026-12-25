@@ -77,6 +77,7 @@ case $kind in
   codex)    set -- fork "$ref" ;;
   pi)       set -- --fork "$ref" ;;         # takes a session file or id
   opencode) set -- --session "$ref" --fork ;;
+  qodercli) set -- --resume "$ref" --fork-session ;;
   *) fail "no fork recipe for $kind" ;;
 esac
 if [ "$ref_kind" != id ] && [ "$kind" != pi ]; then
