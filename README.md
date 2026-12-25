@@ -3,10 +3,10 @@
 Fork the focused agent's conversation into a new tab, split, or workspace in
 [Herdr](https://herdr.dev), and keep the original running.
 
-One keypress on a pane running Claude Code, Codex, Pi, or OpenCode opens a copy
-of that conversation next to it, in the same working directory. The copy gets
-its own session id, so you can take it in a different direction while the
-original keeps going, even if it is mid-turn.
+One keypress on a pane running Claude Code, Codex, Pi, OpenCode, or Qoder CLI
+opens a copy of that conversation next to it, in the same working directory. The
+copy gets its own session id, so you can take it in a different direction while
+the original keeps going, even if it is mid-turn.
 
 | Agent | What the new pane runs |
 | --- | --- |
@@ -14,6 +14,7 @@ original keeps going, even if it is mid-turn.
 | Codex | `codex fork <id>` |
 | Pi | `pi --fork <session-file-or-id>` |
 | OpenCode | `opencode --session <id> --fork` |
+| Qoder CLI | `qodercli --resume <id> --fork-session` |
 
 ## How it works
 
